@@ -1,0 +1,13 @@
+{
+  "id": "0eaf5b1d-0c7d-4d75-9c44-a0f7c38a97ac",
+  "name": "Grade staging",
+  "values": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:3100",
+      "type": "default",
+      "enabled": true
+    }
+  ],
+  "_postman_variable_scope": "environment"
+}
